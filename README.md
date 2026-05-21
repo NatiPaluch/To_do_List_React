@@ -1,50 +1,39 @@
-# Welcome to your Expo app 👋
+ To-Do List — React Native + Expo
+Aplicativo de lista de tarefas com persistência local usando AsyncStorage.
+ Funcionalidades
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+ Adicionar tarefas
+ Marcar tarefas como concluídas
+ Excluir tarefas
+ Persistência local — tarefas salvas automaticamente com AsyncStorage
+ Tarefas carregadas automaticamente ao abrir o app
 
-## Get started
 
-1. Install dependencies
+Como executar
+Pré-requisitos
 
-   ```bash
-   npm install
-   ```
+Node.js instalado
+Aplicativo Expo Go no celular (Android | iOS)
 
-2. Start the app
+Passo a passo
+# 1. Clone o repositório
+git clone https://github.com/NatiPaluch/To_do_List_React.git
+cd To_do_List_React
 
-   ```bash
-   npx expo start
-   ```
+# 2. Instale as dependências
+npm install
 
-In the output, you'll find options to open the app in a
+# 3. Inicie o projeto
+npx expo start
+Escaneie o QR Code com o Expo Go (Android) ou a câmera (iOS).
+Ou clique na tecla "a" para iniciar no android studio 
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+ Dependência de persistência
+bashnpm install @react-native-async-storage/async-storage
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+ Teste de persistência
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Abra o app
+Adicione uma ou mais tarefas
+Feche completamente o app
+Abra novamente — as tarefas devem aparecer com o mesmo status 
